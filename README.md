@@ -1,6 +1,6 @@
 # Airline Database
 
-We built this Java desktop application as a team project for a Grade 12 computer science course I took in Grade 11. The course limited which Java language features we could use and shaped how we organized the code.
+We built this Java desktop application as a team project for a Grade 12 computer science course. The course limited which Java language features we could use and shaped how we organized the code.
 
 Users can sort flights, view a seating chart, book a seat and cancel a reservation. The application stores flights and seat assignments in local files under `resources/database/`. **All passenger records are synthetic**, including names, dates of birth and contact details.
 
